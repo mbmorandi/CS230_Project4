@@ -246,7 +246,7 @@ problematic content is detected. However, files identified as containing malware
 
 StudentShare's objective is to make academic file sharing as fast and seamless as possible. However, testing the platform primarily with technically experienced users could produce misleading results because students have different levels of technical knowledge, accessibility needs, and familiarity with digital tools. A system that appears simple to its developers might still be difficult for other students to use. To address this issue, StudentShare will conduct inclusive usability testing and monitor performance across different user groups. User experience researchers, accessibility specialists, software engineers, and students from varied academic backgrounds will help design and conduct these tests. 
 
-## 2: Cultural Policy 
+# 2: Cultural Policy 
 
 ### 2.A. Core Values 
 
