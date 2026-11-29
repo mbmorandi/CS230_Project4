@@ -68,14 +68,8 @@ Ratings estimate foreseeable risk during early deployment. Ratings are qualitati
 |---|---|---|---|---|
 |Students|Mid|High|High|High|
 |Instructors|Mid|Mid|High|High|
-|Campus IT and|Mid|Mid|Mid|Mid|
-
-
-
-|Accessibility<br>Staff|||||
-|---|---|---|---|---|
-|Copyright|High|Low|High|High|
-|Holders|||||
+|Campus IT and Accessibility Staff|Mid|Mid|Mid|Mid|
+|Copyright Holders|High|Low|High|High|
 |StudentShare|High|Mid|High|Mid|
 
 
@@ -231,11 +225,8 @@ StudentShare values the safety of its users so in order to prevent copyright inf
 |StudentShare|High|Mid|Mid|Mid|
 |Users (Students)|Low|Mid|Low|Low|
 |Educational<br>Institutions|Low|Mid|Mid|Low|
-
-
-
 |Copyright<br>Owners|Mid|Low|High|High|
-|---|---|---|---|---|
+
 
 
 
@@ -351,7 +342,7 @@ Dr. Green is the former Director of Open Education at Creative Commons. He holds
 
 He was selected to oversee StudentShare’s equitable access and accessibility policies. His expertise would help the company evaluate whether its technology and business model reduce barriers to education and encourage the responsible distribution of openly licensed educational materials. 
 
-## 5: References 
+# 5: References 
 
 [1] U.S. Copyright Office. n.d. What Is Copyright? Retrieved October 22, 2026 from https://www.copyright.gov/what-is-copyright/ 
 
